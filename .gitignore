@@ -1,15 +1,25 @@
-# Ignore virtual environment
+# Python virtual environment
 .venv/
 venv/
 
-# Ignore large model files
-*.h5
-*.hdf5
+# Dataset
+data/
+dataset/
+frames/
 
-# Python cache
+# Video files
+*.avi
+*.mp4
+
+# Large model files
+*.h5
+*.tflite
+
+# Tensorflow, OpenCV cache
 __pycache__/
 *.pyc
+*.pyd
+*.dll
 
-# OS files
+# System files
 .DS_Store
-Thumbs.db
